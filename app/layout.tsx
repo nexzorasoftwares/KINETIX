@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     "Gear up for a healthier you with premium sports, gym, and fitness equipment for every age and every goal.",
   icons: {
     icon: "/kinetix-logo.png",
+    apple: "/kinetix-logo.png",
   },
 };
 
